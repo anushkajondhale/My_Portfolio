@@ -11,49 +11,56 @@ const Education: React.FC = () => {
 
   const education = [
     {
-      degree: "Bachelor of Science in Computer Science",
-      institution: "University of California, Berkeley",
-      year: "2018-2022",
-      description: "Focused on distributed systems, cloud computing, and software engineering principles.",
-      gpa: "3.8/4.0"
+      degree: "M.Tech (Masters of Technology)",
+      institution: "MKSSS's Cummins College of Engineering for Women, Pune",
+      year: "2024-Present",
+      description: "Pursuing advanced studies in technology with focus on emerging technologies, research methodologies, and specialized engineering applications.",
+      status: "Pursuing"
     },
     {
-      degree: "Master of Science in Cloud Computing",
-      institution: "Stanford University",
-      year: "2022-2024",
-      description: "Advanced studies in cloud architecture, DevOps practices, and infrastructure automation.",
-      gpa: "3.9/4.0"
+      degree: "B.E. in Electronics and Telecommunication",
+      institution: "Bharati Vidyapeeth's College of Engineering for Women, Pune",
+      year: "2020-2024",
+      description: "Comprehensive study of electronics, telecommunications, signal processing, and embedded systems with practical applications in modern technology.",
+      status: "Completed"
+    },
+    {
+      degree: "Diploma in Computer Engineering",
+      institution: "Gramin Polytechnic Vishunpuri, Nanded",
+      year: "2017-2020",
+      description: "Foundation studies in computer engineering, programming fundamentals, database systems, and software development principles.",
+      status: "Completed"
     }
   ];
 
   const certifications = [
     {
-      name: "AWS Certified Solutions Architect - Professional",
+      name: "AWS Cloud Practitioner",
       issuer: "Amazon Web Services",
       year: "2024",
-      credentialId: "AWS-PSA-123456",
-      link: "/Resume_DevOps (1).pdf"
+      credentialId: "Pursuing",
+      link: "#"
     },
     {
-      name: "Certified Kubernetes Administrator (CKA)",
-      issuer: "Cloud Native Computing Foundation",
-      year: "2023",
-      credentialId: "CKA-789012",
-      link: "/Resume_DevOps (1).pdf"
-    },
-    {
-      name: "HashiCorp Certified: Terraform Associate",
-      issuer: "HashiCorp",
-      year: "2023",
-      credentialId: "HC-TA-345678",
-      link: "/Resume_DevOps (1).pdf"
-    },
-    {
-      name: "Docker Certified Associate",
+      name: "Docker Fundamentals",
       issuer: "Docker Inc.",
-      year: "2022",
-      credentialId: "DCA-901234",
-      link: "/Resume_DevOps (1).pdf"
+      year: "2024",
+      credentialId: "Self-Study",
+      link: "#"
+    },
+    {
+      name: "Kubernetes Basics",
+      issuer: "Cloud Native Computing Foundation",
+      year: "2024",
+      credentialId: "In Progress",
+      link: "#"
+    },
+    {
+      name: "DevOps Foundation",
+      issuer: "DevOps Institute",
+      year: "2024",
+      credentialId: "Learning Path",
+      link: "#"
     }
   ];
 
@@ -124,8 +131,8 @@ const Education: React.FC = () => {
                     <p className="text-white/70 mb-3">
                       {edu.description}
                     </p>
-                    <div className="text-sm text-green-400">
-                      GPA: {edu.gpa}
+                    <div className={`text-sm font-semibold ${edu.status === 'Pursuing' ? 'text-blue-400' : 'text-green-400'}`}>
+                      Status: {edu.status}
                     </div>
                   </div>
                 ))}
@@ -173,8 +180,8 @@ const Education: React.FC = () => {
 
               <div className="mt-8 p-4 bg-gradient-to-r from-blue-500/10 to-purple-500/10 rounded-xl border border-blue-500/20">
                 <p className="text-white/80 text-sm">
-                  <strong>Note:</strong> All certification details and verification links are available in my resume. 
-                  Click the external link icons to view the complete documentation.
+                  <strong>Note:</strong> Currently pursuing professional certifications in cloud computing and DevOps technologies 
+                  to complement my academic background and enhance my technical expertise.
                 </p>
               </div>
             </div>

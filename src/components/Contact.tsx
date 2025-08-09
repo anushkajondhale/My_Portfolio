@@ -13,19 +13,19 @@ const Contact: React.FC = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "devops@example.com",
-      href: "mailto:devops@example.com"
+      value: "jondhaleanushka1146@gmail.com",
+      href: "mailto:jondhaleanushka1146@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567"
+      value: "+91 8983580879",
+      href: "tel:+918983580879"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Pune, Maharashtra",
       href: "#"
     }
   ];
@@ -34,19 +34,19 @@ const Contact: React.FC = () => {
     {
       icon: Linkedin,
       name: "LinkedIn",
-      href: "https://linkedin.com/in/devops-engineer",
+      href: "https://linkedin.com/in/anushka-jondhale",
       color: "from-blue-500 to-blue-600"
     },
     {
       icon: Github,
       name: "GitHub",
-      href: "https://github.com/devops-engineer",
+      href: "https://github.com/anushkajondhale",
       color: "from-gray-600 to-gray-800"
     },
     {
       icon: Twitter,
       name: "Twitter",
-      href: "https://twitter.com/devops_engineer",
+      href: "https://twitter.com/anushka_jondhale",
       color: "from-blue-400 to-blue-500"
     }
   ];

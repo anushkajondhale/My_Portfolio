@@ -14,36 +14,36 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
-      title: "Multi-Cloud Infrastructure Platform",
-      description: "Designed and implemented a multi-cloud infrastructure platform using Terraform, supporting AWS, Azure, and GCP with automated provisioning and cost optimization.",
+      title: "Ansible Cluster in Docker & Kubernetes",
+      description: "Created an Ansible Cluster in Docker Container & Kubernetes Pod environment. Setup Ansible Master and Nodes manually in Docker containers and inside a Kubernetes Pod environment for automation testing.",
       image: "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
-      tags: ["Terraform", "AWS", "Azure", "GCP", "Python"],
-      github: "https://github.com",
-      demo: "https://demo.com"
+      tags: ["Ansible", "Docker", "Kubernetes", "DevOps", "Automation"],
+      github: "https://github.com/anushkajondhale/Ansible-Cluster-",
+      demo: "https://github.com/anushkajondhale/Ansible-Cluster-"
     },
     {
-      title: "Kubernetes CI/CD Pipeline",
-      description: "Built a comprehensive CI/CD pipeline using Jenkins, Docker, and Kubernetes with automated testing, security scanning, and blue-green deployments.",
+      title: "Machine Learning Project",
+      description: "Comprehensive machine learning project demonstrating data analysis, model training, and deployment using Python. Includes data preprocessing, feature engineering, and model evaluation.",
       image: "https://images.pexels.com/photos/1181677/pexels-photo-1181677.jpeg?auto=compress&cs=tinysrgb&w=800",
-      tags: ["Kubernetes", "Jenkins", "Docker", "Helm", "ArgoCD"],
-      github: "https://github.com",
-      demo: "https://demo.com"
+      tags: ["Python", "Machine Learning", "Data Analysis", "Jupyter", "Scikit-learn"],
+      github: "https://github.com/anushkajondhale/ML_Project",
+      demo: "https://github.com/anushkajondhale/ML_Project"
     },
     {
-      title: "Serverless Monitoring Solution",
-      description: "Developed a serverless monitoring and alerting system using AWS Lambda, CloudWatch, and SNS with custom dashboards and automated incident response.",
+      title: "Emotion Detection Deep Learning Project",
+      description: "Deep learning project for emotion detection using neural networks. Built with TensorFlow/Keras for real-time emotion recognition from facial expressions with high accuracy.",
       image: "https://images.pexels.com/photos/1181676/pexels-photo-1181676.jpeg?auto=compress&cs=tinysrgb&w=800",
-      tags: ["AWS Lambda", "CloudWatch", "SNS", "Python", "Grafana"],
-      github: "https://github.com",
-      demo: "https://demo.com"
+      tags: ["Deep Learning", "TensorFlow", "Computer Vision", "Jupyter", "Neural Networks"],
+      github: "https://github.com/anushkajondhale/Emotion_detection_DLproject",
+      demo: "https://github.com/anushkajondhale/Emotion_detection_DLproject"
     },
     {
-      title: "Infrastructure as Code Framework",
-      description: "Created a reusable IaC framework with Terraform modules, automated testing, and compliance checks for enterprise-grade infrastructure deployment.",
+      title: "Contact Manager Web Application",
+      description: "Full-stack web application for contact management with responsive design. Features include contact CRUD operations, search functionality, and modern web technologies.",
       image: "https://images.pexels.com/photos/1181678/pexels-photo-1181678.jpeg?auto=compress&cs=tinysrgb&w=800",
-      tags: ["Terraform", "AWS", "Terratest", "GitHub Actions", "Compliance"],
-      github: "https://github.com",
-      demo: "https://demo.com"
+      tags: ["HTML", "CSS", "JavaScript", "Web Development", "Frontend"],
+      github: "https://github.com/anushkajondhale/contact-manager-project",
+      demo: "https://github.com/anushkajondhale/contact-manager-project"
     }
   ];
 

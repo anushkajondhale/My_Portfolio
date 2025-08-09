@@ -32,10 +32,10 @@ const Footer: React.FC = () => {
           {/* Logo/Brand */}
           <div className="mb-8">
             <h3 className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent">
-              DevOps Pro
+              Anushka Jondhale
             </h3>
             <p className="text-white/60 mt-2">
-              Building the future of cloud infrastructure
+              Building scalable cloud infrastructure with DevOps excellence
             </p>
           </div>
 
@@ -45,7 +45,7 @@ const Footer: React.FC = () => {
           {/* Copyright */}
           <div className="flex flex-col md:flex-row items-center justify-between text-white/60">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
-              <span>© 2024 DevOps Pro. All rights reserved.</span>
+              <span>© 2024 Anushka Jondhale. All rights reserved.</span>
             </div>
             
             <div className="flex items-center space-x-2">

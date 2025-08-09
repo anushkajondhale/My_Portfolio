@@ -77,7 +77,7 @@ const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
           <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-r from-blue-400 to-purple-600 p-1">
             <div className="w-full h-full rounded-full bg-slate-800 flex items-center justify-center">
               <div className="w-16 h-16 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center text-white text-xl font-bold">
-                DE
+                AJ
               </div>
             </div>
           </div>
@@ -86,7 +86,7 @@ const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
         {/* Loading Text */}
         <div className="loading-text mb-8">
           <h1 className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent mb-2">
-            DevOps Pro
+            Anushka Jondhale
           </h1>
           <p className="text-white/70">Loading portfolio...</p>
         </div>

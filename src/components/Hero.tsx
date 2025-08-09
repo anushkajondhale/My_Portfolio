@@ -68,7 +68,7 @@ const Hero: React.FC = () => {
             <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-r from-blue-400 to-purple-600 p-1">
               <div className="w-full h-full rounded-full bg-slate-800 flex items-center justify-center">
                 <div className="w-24 h-24 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center text-white text-2xl font-bold">
-                  DE
+                  AJ
                 </div>
               </div>
             </div>
@@ -76,14 +76,18 @@ const Hero: React.FC = () => {
 
           <h1 ref={titleRef} className="text-5xl md:text-7xl font-bold mb-6">
             <span className="bg-gradient-to-r from-blue-400 via-purple-500 to-cyan-400 bg-clip-text text-transparent">
-              DevOps Engineer
+              Anushka Jondhale
             </span>
           </h1>
+          
+          <h2 className="text-2xl md:text-3xl font-semibold text-white/90 mb-4">
+            DevOps Engineer
+          </h2>
 
-          <p ref={subtitleRef} className="text-xl md:text-2xl text-white/80 mb-8 leading-relaxed">
-            AWS Cloud & DevOps Engineer specializing in scalable infrastructure,
-            <br />
-            CI/CD pipelines, and cloud-native solutions
+          <p ref={subtitleRef} className="text-lg md:text-xl text-white/80 mb-8 leading-relaxed max-w-4xl">
+            DevOps Engineer skilled in CI/CD automation, Docker, Kubernetes, and IaC (Terraform/Ansible). 
+            Experienced with cloud platforms, monitoring tools, and security best practices to deliver 
+            scalable, reliable, and high-availability systems.
           </p>
 
           <div ref={ctaRef} className="space-y-6">
@@ -91,15 +95,15 @@ const Hero: React.FC = () => {
             <div className="flex flex-wrap justify-center gap-6 text-white/70 mb-8">
               <div className="flex items-center space-x-2">
                 <Mail size={18} />
-                <span>devops@example.com</span>
+                <span>jondhaleanushka1146@gmail.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Phone size={18} />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 8983580879</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin size={18} />
-                <span>San Francisco, CA</span>
+                <span>Pune, Maharashtra</span>
               </div>
             </div>
 
